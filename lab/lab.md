@@ -35,6 +35,26 @@ Large scale bengali LLM benchmark on Science and Engineering questionire.
 - link: Project Notes (https://github.com/md-muqtadir-fuad/msdi-maritime-disruption-index)
 Can LLMs give any predictive signals about the incoming disruption?
 
+### BezierLab
+- link: Project Notes (https://github.com/md-muqtadir-fuad/BezierLab)
+Desktop GUI for constructing N-degree Bézier curves with live control-point editing.
+
+### eGov-Lens
+- link: Project Notes (https://github.com/md-muqtadir-fuad/eGov-Lens)
+A multi-dimensional machine learning pipeline for aspect-based public feedback analysis on Bengali e-government platforms.
+
+### Meal Optimization System
+- link: Project Notes (https://github.com/md-muqtadir-fuad/meal-optimizer)
+Linear programming framework using Gurobi to optimize monthly dormitory dining meal plans, minimizing cost while satisfying nutritional constraints.
+
+### BNWP WikiConnect Theme v2
+- link: Project Notes (https://github.com/bnwp/bnwp-wp-theme-v2)
+Bengali-first WordPress theme for Bangla WikiConnect featuring custom project pages, activity archives, and member profiles.
+
+### uloader
+- link: Project Notes (https://md-muqtadir-fuad.github.io/uloader/)
+A multi-connection fast download manager for Windows with browser extension integration and video-site support.
+
 
 # Papers
 

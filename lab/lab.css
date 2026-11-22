@@ -235,27 +235,6 @@ html, body {
   color: #000;
 }
 
-/* The completed-projects drawer collapses to a thin black strip with no label */
-.drawer-section[data-drawer="completed"].collapsed {
-  flex: 0 0 8px;
-}
-
-.drawer-section[data-drawer="completed"] {
-  border-right: none;
-}
-
-.drawer-section[data-drawer="completed"] .drawer-tab {
-  width: 8px;
-  min-width: 8px;
-  background-color: #000000;
-  border: none;
-  padding-top: 0;
-  cursor: pointer;
-}
-
-.drawer-section[data-drawer="completed"].collapsed:hover .drawer-tab {
-  background-color: #18181b;
-}
 
 /* Expanded Panel Content */
 .drawer-content {

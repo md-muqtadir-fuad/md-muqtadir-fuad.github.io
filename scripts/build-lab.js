@@ -106,7 +106,9 @@ function renderProjects(lines) {
       }
 
       const isHash = !linkUrl || linkUrl === '#';
-      const linkAttr = isHash ? ' onclick="event.preventDefault();"' : '';
+      const linkAttr = isHash
+        ? ' onclick="event.preventDefault();"'
+        : ' target="_blank" rel="noopener noreferrer"';
 
       return [
         `            <!-- Item ${numStr} -->`,
@@ -128,7 +130,7 @@ function renderPapers(lines) {
     .map((e) => {
       const links = parseLinks(e.fields.links || '')
         .map((l) => {
-          const external = l.url.startsWith('http') ? ' target="_blank" rel="noopener noreferrer"' : '';
+          const external = !l.url.startsWith('#') ? ' target="_blank" rel="noopener noreferrer"' : '';
           return `                <a href="${escapeHtml(l.url)}" class="editorial-link"${external}>${escapeHtml(l.label)}</a>`;
         })
         .join('\n');
